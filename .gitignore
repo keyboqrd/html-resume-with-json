@@ -1,0 +1,5 @@
+node_modules
+html/_*.json
+html/_*.txt
+o/
+tmp/

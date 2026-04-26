@@ -1,0 +1,115 @@
+{
+  "title": "John Doe",
+  "subtitle": "Full Stack Developer",
+  "summary": {
+    "content": "A highly motivated and experienced software engineer with a passion for creating innovative solutions.",
+    "details": [
+      "Experienced in full-stack development, with a strong focus on front-end technologies.",
+      "Proven ability to lead projects and mentor junior developers."
+    ]
+  },
+  "sectionTitles": {
+    "professionalCareer": "Professional Career",
+    "education": "Education",
+    "language": "Language",
+    "skills": "Skills"
+  },
+  "basicInfo": {
+    "l": [
+      "John Doe",
+      "01/01/1990",
+      "Male"
+    ],
+    "r": [
+      "+1 (123) 456-7890",
+      "john.doe@example.com"
+    ]
+  },
+  "skills": [
+    {
+      "fontSize": "12px",
+      "content": "JavaScript"
+    },
+    {
+      "fontSize": "12px",
+      "content": "React"
+    },
+    {
+      "fontSize": "12px",
+      "content": "Node.js"
+    },
+    {
+      "fontSize": "12px",
+      "content": "HTML & CSS"
+    },
+    {
+      "fontSize": "12px",
+      "content": "SQL"
+    },
+    {
+      "fontSize": "12px",
+      "content": "Git"
+    }
+  ],
+  "professionalCareer": [
+    {
+      "role": "Senior Software Engineer",
+      "date": "2020 - Present",
+      "company": "Tech Solutions Inc. [0]",
+      "websites": [
+        "http://example.com",
+        "http://example1.com",
+        "http://example2.com"
+      ],
+      "location": "San Francisco, CA",
+      "summary": "A brief, one or two-line summary of the role can go here. See more at [0]",
+      "projects": [
+        {
+          "summary": "A brief, one or two-line summary of the project can go here. See more at [1]",
+          "details": [
+            "Led the development of a new cloud-based platform. [2]",
+            "Mentored junior developers and conducted code reviews.",
+            "Improved application performance by 30%."
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "date": "2017 - 2020",
+      "company": "Innovate Corp. [0]",
+      "websites": [
+        "http://example.net"
+      ],
+      "location": "New York, NY",
+      "projects": [
+        {
+          "summary": "Another brief summary for the second role.",
+          "details": [
+            "Developed and maintained features for a large-scale web application.",
+            "Collaborated with cross-functional teams to define and ship new features."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Stanford University [*]",
+      "website": "http://stanford.edu",
+      "date": "2015 - 2017",
+      "location": "Stanford, CA",
+      "major": "Master of Science in Computer Science"
+    },
+    {
+      "school": "University of California, Berkeley",
+      "date": "2011 - 2015",
+      "location": "Berkeley, CA",
+      "major": "Bachelor of Science in Electrical Engineering and Computer Sciences"
+    }
+  ],
+  "languages": [
+    "English (Native)",
+    "Spanish (Professional Working Proficiency)"
+  ]
+}

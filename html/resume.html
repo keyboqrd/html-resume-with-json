@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="title-container">
+        <h1 id="resume-title"></h1>
+        <span id="resume-subtitle" class="resume-subtitle"></span>
+      </div>
+
+      <section class="section">
+        <div class="info-grid" id="basic-info-content">
+          <div id="basic-info-left"></div>
+          <div id="basic-info-right"></div>
+        </div>
+        <hr />
+      </section>
+
+      <section class="section details" id="summary-section">
+        <p id="summary-content"></p>
+      </section>
+
+      <section class="section" id="skills-section">
+        <h2 id="skills-title"></h2>
+        <ul id="skills-content">
+          <!-- Skill items will be inserted here by JavaScript -->
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 id="professional-career-title"></h2>
+        <div id="professional-career-content">
+          <!-- Career items will be inserted here by JavaScript -->
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 id="education-title"></h2>
+        <div id="education-content">
+          <!-- Education items will be inserted here by JavaScript -->
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 id="language-title"></h2>
+        <ul id="language-content">
+          <!-- Language items will be inserted here by JavaScript -->
+        </ul>
+      </section>
+    </main>
+
+    <!-- Templates for dynamic content -->
+    <template id="career-item-template">
+      <article class="career-item">
+        <div class="career-header">
+          <span class="company-name"></span>
+          <!-- Swapped from career-role -->
+          <span class="company-location"></span>
+          <!-- Swapped from career-date -->
+        </div>
+        <div class="company-info">
+          <span class="career-role"></span>
+          <!-- Swapped from company-name -->
+          <span class="career-date"></span>
+          <!-- Swapped from company-location -->
+        </div>
+      </article>
+    </template>
+
+    <template id="education-item-template">
+      <article class="education-item">
+        <div class="education-header">
+          <span class="education-school"></span>
+          <span class="education-location"></span>
+          <!-- Swapped from education-date -->
+        </div>
+        <div class="education-details">
+          <span class="education-major"></span>
+          <span class="education-date"></span>
+          <!-- Swapped from education-location -->
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>

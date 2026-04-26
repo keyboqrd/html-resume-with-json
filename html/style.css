@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond&family=Noto+Serif+SC:wght@400&display=swap");
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  background-color: #eee;
+  font-family: "EB Garamond", "Garamond", "Times New Roman", "Noto Serif SC",
+    Times, serif !important;
+  font-size: 10pt;
+  /* Slightly reduced global font size */
+  color: #000;
+  line-height: 1.4;
+  /* Slightly reduced global line height */
+}
+
+.page {
+  background-color: #fff;
+  width: 210mm;
+  min-height: 297mm;
+  /* Use min-height to prevent overflow issues */
+  margin: 1cm auto;
+  padding: 20mm;
+  box-sizing: border-box;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.title-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 3mm;
+}
+
+h1 {
+  font-weight: bold;
+  /* Make h1 bold */
+  text-align: left;
+  /* Align h1 to the left */
+  font-size: 15pt;
+  /* Adjusted for new body font size */
+  margin-bottom: 0;
+  /* Reset margin since container handles spacing */
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  /* Relative unit for letter spacing */
+  position: absolute;
+  left: 0;
+}
+
+.resume-subtitle {
+  font-size: 11pt;
+  font-style: italic;
+  color: #555;
+  text-align: center;
+}
+
+h2 {
+  font-size: 14pt;
+  /* Adjusted for new body font size */
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+  margin-top: 8mm;
+  margin-bottom: 4mm;
+  font-weight: bold;
+  /* Make section titles bold */
+}
+
+.section {
+  margin-bottom: 8mm;
+}
+
+#summary-section {
+  margin-top: -6mm;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.info-grid>div:nth-child(2) {
+  /* Target the second column of info-grid */
+  text-align: right;
+}
+
+.info-grid p {
+  margin-bottom: 2mm;
+  margin-top: 0;
+  line-height: 1.2;
+  /* Reduced line height */
+}
+
+hr {
+  /* Styling for the splitter */
+  border: none;
+  border-top: 1px solid #000;
+  /* Match h2 border style */
+  margin-top: 2mm;
+  /* Reduce distance to content above */
+  margin-bottom: 2mm;
+  /* Bring summary closer */
+}
+
+.career-item,
+.education-item {
+  margin-bottom: 5mm;
+}
+
+.career-header,
+.education-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.company-name,
+.education-school {
+  font-weight: bold;
+}
+
+.education-details {
+  display: flex;
+  justify-content: space-between;
+}
+
+.company-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2mm;
+}
+
+.company-website {
+  color: #000;
+  /* Use black color for link symbol */
+  text-decoration: none;
+  /* Without underscore */
+  margin-left: 0.2em;
+  /* Add a tiny bit of space */
+}
+
+.details ul {
+  padding-left: 5mm;
+  margin-top: 2mm;
+}
+
+.details ul ul {
+  margin-top: 0;
+  /* Remove top margin for nested ul (between summary and details) */
+}
+
+.details li {
+  margin-bottom: 1.5mm;
+}
+
+.details ul ul {
+  padding-left: 5mm;
+  list-style-type: disc;
+  /* Explicitly set to filled circle */
+}
+
+.details ul ul li {
+  margin-bottom: 1mm;
+  /* Slightly smaller margin between detail items */
+}
+
+.details ul ul li::marker {
+  font-size: 8pt;
+  /* Smaller bullet for details */
+}
+
+.project-summary {
+  display: block;
+  margin-bottom: 1mm;
+  /* Reduced spacing between summary and details */
+}
+
+#skills-content li::marker {
+  font-size: 10pt;
+}
+
+#skills-content {
+  padding-left: 5mm;
+}
+
+#language-content {
+  padding-left: 5mm;
+}
+
+/* --- PRINT STYLES --- */
+@page {
+  size: A4;
+  margin: 20mm;
+  /* Uniform margin for all pages */
+}
+
+@media print {
+
+  html,
+  body {
+    font-size: 10pt;
+  }
+
+  body {
+    background-color: #fff;
+  }
+
+  .page {
+    /* Reset all screen styling for the page container */
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    /* Let @page margins handle this */
+    box-shadow: none;
+  }
+
+  /* --- Explicit Print Margins and Paddings --- */
+  h1 {
+    margin-bottom: 3mm;
+  }
+
+  h2 {
+    padding-bottom: 5px;
+    margin-top: 8mm;
+    margin-bottom: 4mm;
+  }
+
+  .section {
+    margin-bottom: 8mm;
+  }
+
+  .info-grid p {
+    margin-bottom: 2mm;
+    margin-top: 0;
+    line-height: 1.2;
+  }
+
+  hr {
+    border: none;
+    border-top: 1px solid #000;
+    margin-top: 2mm;
+    margin-bottom: 2mm;
+  }
+
+  .career-item,
+  .education-item {
+    margin-bottom: 5mm;
+  }
+
+  .company-info {
+    margin-bottom: 2mm;
+  }
+
+  .details ul {
+    padding-left: 5mm;
+    margin-top: 2mm;
+  }
+
+  .details li {
+    margin-bottom: 1.5mm;
+  }
+
+  .language-list,
+  .misc-list {
+    padding-left: 5mm;
+  }
+}
